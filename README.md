@@ -9,7 +9,7 @@
 
 ### 👋 Selam
 
-Arayüz, PHP ve küçük araçlar üzerine çalışıyorum. Şu sıralar **Kartik Alpha** üzerindeyim.
+Arayüz, PHP ve küçük araçlar üzerine çalışıyorum. Şu sıralar **DeskAI** üzerindeyim.
 
 *Web developer from Ankara, building interfaces, PHP apps and small tools.*
 
