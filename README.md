@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://acipasta.org.tr/"><img src="https://img.shields.io/badge/Web%20sitem-acipasta.org.tr-ec3b78?style=for-the-badge" alt="Web sitem"></a>
-  <a href="[https://discord.gg/acipasta](https://discord.gg/Jv6TEhRbrA)"><img src="https://img.shields.io/badge/Discord-sunucuya%20kat%C4%B1l-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord sunucusu"></a>
+  <a href="https://discord.gg/Jv6TEhRbrA"><img src="https://img.shields.io/badge/Discord-sunucuya%20kat%C4%B1l-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord sunucusu"></a>
 </p>
 
 ### 👋 Selam
